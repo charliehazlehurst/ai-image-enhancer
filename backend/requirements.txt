@@ -1,0 +1,19 @@
+# requirements.txt
+
+# Core ESRGAN + deps
+realesrgan==0.3.0
+basicsr==1.4.2
+facexlib==0.2.5
+
+# Deep learning
+torch>=1.10.0
+torchvision>=0.11.0
+
+# Image handling
+opencv-python
+Pillow
+numpy
+
+# Web backend (if using FastAPI / Flask)
+fastapi
+uvicorn
